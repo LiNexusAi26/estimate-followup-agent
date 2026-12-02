@@ -1,0 +1,31 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "estimate-followup-agent"
+version = "0.1.0"
+description = "AI SMS follow-up for contractor leads and unsold estimates: speed-to-lead, quiet hours, STOP compliance, reply triage, MCP server."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+authors = [{ name = "Khali Jenkins" }]
+keywords = ["sms", "twilio", "lead-follow-up", "contractors", "hvac", "ai-agents", "mcp"]
+dependencies = []
+
+[project.optional-dependencies]
+mcp = ["mcp>=2.3"]
+dev = ["pytest>=8", "mcp>=2.3"]
+
+[project.scripts]
+followup = "followup.app:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/followup"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"prompts" = "followup/prompts"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
