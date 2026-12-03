@@ -2,6 +2,10 @@
 
 **Automated text follow-up for contractors: new leads get a reply in under a minute, and unsold estimates get chased until the customer answers.** Replies are sorted by AI, and anything that needs a human goes straight to the owner's phone.
 
+![What it does](docs/explainer.gif)
+
+*Animated overview of what it does. Full-resolution video: [docs/explainer.mp4](docs/explainer.mp4)*
+
 ## The problem
 
 Home-service businesses lose most of their revenue *after* the phone rings:
